@@ -195,10 +195,10 @@ As refatorações geradas são **recomendações**: o desenvolvedor deve revisá
 
 ## Autores
 
-- Giovanni Ferrari Moyses
-- Guilherme Campos de Andrade
-- Maycon Weslley Viana Cardoso
-- Nicolas Brunaldi de Oliveira
+- [Giovanni Ferrari Moyses](https://github.com/GiovanniFerrari08)
+- [Guilherme Campos de Andrade](https://github.com/guicamposa)
+- [Maycon Weslley Viana Cardoso](https://github.com/cmaycon)
+- [Nicolas Brunaldi de Oliveira](https://github.com/NicolasBrunaldi)
 
 Orientador: Prof. Me. Álvaro André Colombero Prado
 
