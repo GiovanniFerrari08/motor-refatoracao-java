@@ -2,7 +2,7 @@
 
 Ferramenta de **análise estática** que lê o código-fonte de projetos Java legados (a partir do Java 8), identifica estruturas antigas e **gera automaticamente o código refatorado** com recursos modernos disponíveis até o **Java 21 LTS**. O resultado é um relatório HTML navegável com o código original, o código sugerido, a justificativa de cada mudança e uma estimativa do esforço manual poupado.
 
-Projeto desenvolvido como Trabalho de Conclusão de Curso (TCC) em Ciência da Computação na Universidade Paulista (UNIP), 2026: *Desenvolvimento de Software para Refatoração de Código Legado Java*.
+Projeto desenvolvido como Trabalho de Conclusão de Curso (TCC) em Ciência da Computação na Universidade Paulista (UNIP), 2026: *Desenvolvimento de Software para a Refatoração de Código Legado Java*.
 
 ![Dashboard do relatório](docs/img/dashboard.png)
 
